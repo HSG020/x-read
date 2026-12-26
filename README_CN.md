@@ -32,6 +32,8 @@ python3 x_read.py "https://x.com/user/status/1234567890" --json
 
 - **专注方向**：企业 AI 工作流与多智能体落地 · 数据清洗与决策驾驶舱定制 · 商业产品演示片与 3D/WebAR 视觉交付
 - **微信直连（WeChat）**：`DMTGAI20`（加好友备注来意或「开源」）
+- **Telegram**：[@kanyebow](https://t.me/kanyebow)
+- **WhatsApp**：`@kanyebow`
 - **X / Twitter**：[@shbow77](https://x.com/shbow77)
 - **商务合作邮箱**：[kanye@studio.kanyebow.com](mailto:kanye@studio.kanyebow.com)
 - **个人官网 & 390 个在线体验站**：[kanyebow.com](https://kanyebow.com) · [travisbow.com](https://travisbow.com) · [demo.kanyebow.com](https://demo.kanyebow.com)

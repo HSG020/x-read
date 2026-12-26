@@ -59,6 +59,8 @@ If this repo helped you, drop a ⭐ — and if you have a real business problem 
 
 - **X / Twitter**: [@shbow77](https://x.com/shbow77) *(daily open-source drops, live build breakdowns & AI experiments)*
 - **WeChat (微信)**: `DMTGAI20` *(note your project or "GitHub" when adding)*
+- **Telegram**: [@kanyebow](https://t.me/kanyebow)
+- **WhatsApp**: `@kanyebow`
 - **Business Email**: [kanye@studio.kanyebow.com](mailto:kanye@studio.kanyebow.com)
 - **Website & Portfolio**: [kanyebow.com](https://kanyebow.com) · [travisbow.com](https://travisbow.com)
 - **390 Live Interactive Demos**: [demo.kanyebow.com](https://demo.kanyebow.com)

@@ -7,6 +7,8 @@
 
 [**中文说明 (README_CN)**](README_CN.md) · [**Quick Start**](#quick-start) · [**Work With Me**](#connect--custom-projects)
 
+![x-read CLI Preview](assets/preview.png)
+
 ---
 
 ## What It Does

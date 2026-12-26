@@ -4,6 +4,8 @@
 
 [**English README**](README.md) · [**联系与定制合作**](#联系我与定制合作)
 
+![x-read 命令行预览](assets/preview.png)
+
 ## 快速使用
 
 ```bash

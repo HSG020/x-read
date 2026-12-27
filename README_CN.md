@@ -39,6 +39,7 @@ python3 x_read.py "https://x.com/user/status/1234567890" --json
 - **X / Twitter**：[@shbow77](https://x.com/shbow77)
 - **商务合作邮箱**：[kanye@studio.kanyebow.com](mailto:kanye@studio.kanyebow.com)
 - **个人官网 & 390 个在线体验站**：[kanyebow.com](https://kanyebow.com) · [travisbow.com](https://travisbow.com) · [demo.kanyebow.com](https://demo.kanyebow.com)
+- **AI 技能商店与全量对比目录**：[Agensi 16 套技能（含 3 免费）与 4 套组合包](https://www.agensi.io/r/KANYEBOW?to=/creators/kanye-bow&utm_source=github_cn) · [技能对比页](https://stack.travisbow.com/skills/)
 - **作品与案例展厅**：[stack.travisbow.com/cases](https://stack.travisbow.com/cases)
 - **中文自媒体入口**：微信公众号「**破维新境**」（回复 `开发` / `合作` / `学习` / `清单`）｜视频号「**黑士怪**」｜小红书「**小黑挖金机**」
 <!-- CONTACT_CN:END -->

@@ -66,7 +66,8 @@ If this repo helped you, drop a ⭐ — and if you have a real business problem 
 - **Business Email**: [kanye@studio.kanyebow.com](mailto:kanye@studio.kanyebow.com)
 - **Website & Portfolio**: [kanyebow.com](https://kanyebow.com) · [travisbow.com](https://travisbow.com)
 - **390 Live Interactive Demos**: [demo.kanyebow.com](https://demo.kanyebow.com)
-- **Ready-to-Install AI Agent Skills (Agensi.io)**: [Browse all 13 skills & bundles](https://www.agensi.io/r/KANYEBOW?to=/creators/kanye-bow&utm_source=github)
+- **Ready-to-Install AI Agent Skills (Agensi.io)**: [Browse all 16 live skills (3 Free + 13 Paid) & 4 bundles](https://www.agensi.io/r/KANYEBOW?to=/creators/kanye-bow&utm_source=github)
+- **Skills Comparison Hub & `llms.txt`**: [stack.travisbow.com/skills/](https://stack.travisbow.com/skills/) · [llms.txt](https://stack.travisbow.com/llms.txt)
 - **Case Studies & Showreel**: [stack.travisbow.com/cases](https://stack.travisbow.com/cases)
 - **中文自媒体通道**：微信公众号「**破维新境**」（回复 `开发` / `合作` / `学习` / `清单`）｜视频号「**黑士怪**」｜小红书「**小黑挖金机**」
 <!-- CONTACT:END -->
